@@ -1,0 +1,17 @@
+# dependencias
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# carpetas nativas generadas
+ios/
+android/
+
+# otros
+*.log
+.DS_Store
+.env*.local
